@@ -18,13 +18,11 @@
 
 ### About Me
 
-```yaml
-current_focus: Building multiple startups with Quantoxt Inc
-collaboration: Open to collaborating on a chatting app
-looking_for_help_with: "@chris"
-ask_me_about: Websites, Nuxt, Vue, Supabase, Startup life
-fun_fact: I do not go to bed until I fix the bug of the day
-```
+🔭 Currently building multiple startups with Quantoxt Inc<br/>
+👯 Open to collaborating on a chatting app<br/>
+🤝 Looking for help with @chris<br/>
+💬 Ask me about Websites, Nuxt, Vue, Supabase, Startup life<br/>
+⚡ Fun fact: I do not go to bed until I fix the bug of the day
 
 ---
 
