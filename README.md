@@ -64,17 +64,9 @@
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/quantoxt/COLD-OUTREACH">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=quantoxt&repo=COLD-OUTREACH&theme=tokyonight&hide_border=false"/>
-  </a>
-  <a href="https://github.com/quantoxt/holy-grail">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=quantoxt&repo=holy-grail&theme=tokyonight&hide_border=false"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/quantoxt/supa-draft">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=quantoxt&repo=supa-draft&theme=tokyonight&hide_border=false"/>
-  </a>
+  <a href="https://github.com/quantoxt/COLD-OUTREACH"><img src="https://img.shields.io/badge/COLD--OUTREACH-00DC82?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/quantoxt/holy-grail"><img src="https://img.shields.io/badge/holy--grail-646CFF?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/quantoxt/supa-draft"><img src="https://img.shields.io/badge/supa--draft-3ECF8E?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 <table align="center">
@@ -99,23 +91,15 @@
 
 ---
 
-### GitHub Stats
+### GitHub at a Glance
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=quantoxt&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" height="165"/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=quantoxt&theme=tokyonight&hide_border=false" height="165"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=quantoxt&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165"/>
+  <img src="https://img.shields.io/github/followers/quantoxt?style=for-the-badge&logo=github&label=Followers&color=00DC82"/>
+  <img src="https://img.shields.io/github/stars/quantoxt?affiliations=OWNER&style=for-the-badge&logo=github&label=Total%20Stars&color=646CFF"/>
+  <img src="https://komarev.com/ghpvc/?username=quantoxt&style=for-the-badge&color=3ECF8E"/>
 </p>
 
----
-
-### GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=quantoxt&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4"/>
-</p>
+> These dynamic stat cards (github-readme-stats, streak stats, trophies) are currently down on Vercel side (503 / 402 errors), so I removed them. Your native GitHub contribution graph on your profile still shows your activity. Re-add them later if those services come back.
 
 ---
 
@@ -123,12 +107,6 @@
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-</p>
-
-### Top Contributed Repo
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=quantoxt&limit=5&theme=dark&combine_all_yearly_contributions=true"/>
 </p>
 
 ---
