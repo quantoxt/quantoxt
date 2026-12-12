@@ -61,6 +61,16 @@
 
 ---
 
+### Portfolio Case Studies
+
+- [Door Drop Logistics](https://developer.quantoxtinc.com/projects/door-drop-logistics): Parcel booking, rider dispatch, and live tracking.
+- [Morpholis](https://developer.quantoxtinc.com/projects/quillverse): Chapter payments and author revenue sharing.
+- [Mockit](https://developer.quantoxtinc.com/projects/mockit): A Playwright screenshot studio and mockup editor.
+
+[Godstime Okuru’s portfolio](https://developer.quantoxtinc.com/#projects)
+
+---
+
 ### Featured Projects
 
 <p align="center">
